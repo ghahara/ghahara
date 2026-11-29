@@ -1,0 +1,6 @@
+{
+  "name": "Poppo Mus Ghahara",
+  "description": "Portal pembelajaran sekolah bertema anime Bleach dengan navigasi kurikulum Kelas-Mapel-Bab-Materi, media interaktif, dan sinkronisasi Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
